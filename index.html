@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YouFit Gyms Florida | Train With Purpose. Push Your Limits.</title>
+  <meta name="description" content="Affordable Florida gyms with 120+ locations. Memberships from $5 biweekly. Group fitness, small group training, indoor pickleball. Join for $1 + 30 days free." />
+  <meta name="theme-color" content="#0a0a0a" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700;800;900&family=Bebas+Neue&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <!-- Favicon (inline SVG, no external) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23ff5a1f'/%3E%3Ctext x='50' y='68' font-family='Arial Black' font-size='52' font-weight='900' text-anchor='middle' fill='%23fff'%3EY%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+
+  <!-- Loader -->
+  <div class="loader" id="loader">
+    <div class="loader-bar"><span></span></div>
+    <div class="loader-text">YOUFIT <em>FLORIDA</em></div>
+  </div>
+
+  <!-- Canvas parallax background -->
+  <canvas id="parallax" class="parallax-canvas"></canvas>
+
+  <!-- Cursor follower -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- Promo bar -->
+  <div class="promo-bar">
+    <div class="promo-track">
+      <span>JOIN NOW FOR $1 + 30 DAYS FREE</span>
+      <span>•</span>
+      <span>120+ FLORIDA LOCATIONS</span>
+      <span>•</span>
+      <span>MEMBERSHIPS FROM $5 BIWEEKLY</span>
+      <span>•</span>
+      <span>INDOOR PICKLEBALL NOW OPEN</span>
+      <span>•</span>
+      <span>JOIN NOW FOR $1 + 30 DAYS FREE</span>
+      <span>•</span>
+      <span>120+ FLORIDA LOCATIONS</span>
+      <span>•</span>
+      <span>MEMBERSHIPS FROM $5 BIWEEKLY</span>
+      <span>•</span>
+      <span>INDOOR PICKLEBALL NOW OPEN</span>
+      <span>•</span>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <a href="#" class="nav-logo">
+      <span class="logo-mark">Y</span>
+      <span class="logo-text">YOU<span>FIT</span></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#memberships">Memberships</a>
+      <a href="#training">Training</a>
+      <a href="#classes">Classes</a>
+      <a href="#pickleball">Pickleball</a>
+      <a href="#locations">Locations</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="#" class="btn-ghost">Free Pass</a>
+      <a href="#" class="btn-solid">Join Now</a>
+    </div>
+    <button class="nav-burger" id="burger" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#memberships">Memberships</a>
+    <a href="#training">Training</a>
+    <a href="#classes">Classes</a>
+    <a href="#pickleball">Pickleball</a>
+    <a href="#locations">Locations</a>
+    <div class="mobile-cta">
+      <a href="#" class="btn-ghost">Free Pass</a>
+      <a href="#" class="btn-solid">Join Now</a>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- HERO ============================================= -->
+    <section class="hero" id="hero">
+      <div class="hero-bg" id="heroBg"></div>
+      <div class="hero-grid"></div>
+
+      <div class="hero-content">
+        <div class="hero-eyebrow">
+          <span class="pulse"></span>
+          <span>YOUFIT · FLORIDA · 2026</span>
+        </div>
+
+        <h1 class="hero-title" data-split>
+          <span class="line"><span>YOUR</span></span>
+          <span class="line"><span>GOALS</span></span>
+          <span class="line accent"><span>COME FIRST.</span></span>
+        </h1>
+
+        <p class="hero-sub">
+          Train with purpose. Push your limits. Build lasting results.
+          <br/>120+ Florida gyms built around <em>you</em>.
+        </p>
+
+        <div class="hero-ctas">
+          <a href="#memberships" class="btn-mega">
+            <span>JOIN FOR $1</span>
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#locations" class="btn-line">Find a Gym</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat">
+            <div class="stat-num" data-count="120">0</div>
+            <div class="stat-label">FL Gyms</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num" data-count="5">$0</div>
+            <div class="stat-label">Biweekly</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num" data-count="50">0+</div>
+            <div class="stat-label">Classes / wk</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num" data-count="24">0/7</div>
+            <div class="stat-label">Open Hours</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-scroll">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- MARQUEE STRIP =================================== -->
+    <section class="marquee-section">
+      <div class="marquee">
+        <div class="marquee-track">
+          <span>NO LIMITS</span><span>•</span>
+          <span>NO EXCUSES</span><span>•</span>
+          <span>NO SHORTCUTS</span><span>•</span>
+          <span>JUST RESULTS</span><span>•</span>
+          <span>NO LIMITS</span><span>•</span>
+          <span>NO EXCUSES</span><span>•</span>
+          <span>NO SHORTCUTS</span><span>•</span>
+          <span>JUST RESULTS</span><span>•</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTRO ============================================ -->
+    <section class="intro" id="intro">
+      <div class="container">
+        <div class="section-tag">
+          <span class="tag-line"></span>
+          <span>WHY YOUFIT</span>
+        </div>
+
+        <h2 class="display" data-fade>
+          At YouFit, your goals
+          <em>come first.</em>
+        </h2>
+
+        <div class="intro-grid">
+          <div class="intro-card" data-fade>
+            <div class="card-num">01</div>
+            <h3>Built for every body</h3>
+            <p>Whether you're stepping on the floor for the first time or chasing a new PR, our floors are designed to meet you where you are.</p>
+          </div>
+          <div class="intro-card" data-fade>
+            <div class="card-num">02</div>
+            <h3>Pricing that respects you</h3>
+            <p>No contracts designed to trap you. No surprise fees. Just honest, low prices that make training accessible across Florida.</p>
+          </div>
+          <div class="intro-card" data-fade>
+            <div class="card-num">03</div>
+            <h3>Florida-wide access</h3>
+            <p>Train at your home gym, then drop into any of our 120+ Florida locations. Your membership travels with you — for free.</p>
+          </div>
+          <div class="intro-card" data-fade>
+            <div class="card-num">04</div>
+            <h3>Always improving</h3>
+            <p>New equipment, new classes, new amenities. We're constantly reinvesting in your training experience.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MEMBERSHIPS ====================================== -->
+    <section class="memberships" id="memberships">
+      <div class="container">
+        <div class="section-tag">
+          <span class="tag-line"></span>
+          <span>MEMBERSHIPS</span>
+        </div>
+
+        <h2 class="display center" data-fade>
+          Find the <em>membership</em><br/>that fits <em>you.</em>
+        </h2>
+
+        <div class="tier-grid">
+
+          <article class="tier" data-fade>
+            <div class="tier-head">
+              <span class="tier-tag">BASIC</span>
+              <h3>Because basic gets it done.</h3>
+            </div>
+            <div class="tier-price">
+              <span class="from">from</span>
+              <span class="amt">$5</span>
+              <span class="per">/ biweekly</span>
+            </div>
+            <ul class="tier-features">
+              <li><span class="check">✓</span>Cardio, free weights & resistance machines</li>
+              <li><span class="check">✓</span>Performance lifting & turf areas</li>
+              <li><span class="check">✓</span>Full locker room + sauna & steam</li>
+              <li><span class="check">✓</span>Cardio cinema</li>
+              <li><span class="check">✓</span>Affordable personal training add-ons</li>
+            </ul>
+            <a href="#" class="btn-solid full">Join Basic</a>
+          </article>
+
+          <article class="tier featured" data-fade>
+            <div class="tier-flag">MOST POPULAR</div>
+            <div class="tier-head">
+              <span class="tier-tag accent">PREMIUM</span>
+              <h3>Luxe amenities. Low prices.</h3>
+            </div>
+            <div class="tier-price">
+              <span class="from">from</span>
+              <span class="amt">$10</span>
+              <span class="per">/ biweekly</span>
+            </div>
+            <ul class="tier-features">
+              <li><span class="check">✓</span>Everything in Basic, plus:</li>
+              <li><span class="check">✓</span>Group exercise classes</li>
+              <li><span class="check">✓</span>Small group training</li>
+              <li><span class="check">✓</span>Indoor pickleball at select locations</li>
+              <li><span class="check">✓</span>Multi-club access across Florida</li>
+              <li><span class="check">✓</span>50% off guest passes</li>
+            </ul>
+            <a href="#" class="btn-solid full">Join Premium</a>
+          </article>
+
+          <article class="tier elite" data-fade>
+            <div class="tier-flag alt">UNLIMITED</div>
+            <div class="tier-head">
+              <span class="tier-tag gold">PREMIUM+</span>
+              <h3>Nothing is off-limits.</h3>
+            </div>
+            <div class="tier-price">
+              <span class="from">from</span>
+              <span class="amt">$15</span>
+              <span class="per">/ biweekly</span>
+            </div>
+            <ul class="tier-features">
+              <li><span class="check">✓</span>Everything in Premium, plus:</li>
+              <li><span class="check">✓</span>Advanced indoor pickleball booking</li>
+              <li><span class="check">✓</span>Free pickleball equipment rentals</li>
+              <li><span class="check">✓</span>Free guest with every visit</li>
+              <li><span class="check">✓</span>Priority class registration</li>
+              <li><span class="check">✓</span>Zero limits. Maximum value.</li>
+            </ul>
+            <a href="#" class="btn-solid full">Join Premium+</a>
+          </article>
+
+        </div>
+
+        <p class="memberships-fineprint">
+          Biweekly billing. First payment due after 14 days on Basic, Premium and Signature memberships and after 30 days on Premium+. Annual dues after 30 days. Amenities vary by location.
+        </p>
+      </div>
+    </section>
+
+    <!-- TRAINING ========================================= -->
+    <section class="training" id="training">
+      <div class="training-bg"></div>
+      <div class="container">
+        <div class="section-tag light">
+          <span class="tag-line"></span>
+          <span>TRAINING</span>
+        </div>
+
+        <h2 class="display light" data-fade>
+          Real coaching.<br/>
+          <em>Real progress.</em>
+        </h2>
+
+        <div class="training-grid">
+
+          <div class="training-card" data-fade>
+            <div class="training-icon">
+              <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5">
+                <rect x="6" y="26" width="6" height="12" rx="1"/>
+                <rect x="52" y="26" width="6" height="12" rx="1"/>
+                <rect x="14" y="22" width="4" height="20"/>
+                <rect x="46" y="22" width="4" height="20"/>
+                <rect x="20" y="29" width="24" height="6" rx="1"/>
+              </svg>
+            </div>
+            <h3>Small Group Training</h3>
+            <p>Coach-led sessions capped at small sizes. Get the energy of a group, the attention of 1-on-1. Strength, conditioning, mobility.</p>
+            <span class="card-cta">See Schedule →</span>
+          </div>
+
+          <div class="training-card" data-fade>
+            <div class="training-icon">
+              <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5">
+                <circle cx="32" cy="20" r="8"/>
+                <path d="M16 56c0-9 7-16 16-16s16 7 16 16"/>
+              </svg>
+            </div>
+            <h3>Personal Training</h3>
+            <p>1-on-1 coaching tailored to your goals. Affordable add-on packages with certified trainers who actually know their craft.</p>
+            <span class="card-cta">Book a Session →</span>
+          </div>
+
+          <div class="training-card" data-fade>
+            <div class="training-icon">
+              <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M12 32h40M22 22l-10 10 10 10M42 22l10 10-10 10"/>
+              </svg>
+            </div>
+            <h3>Functional Turf</h3>
+            <p>Dedicated turf zones for sleds, battle ropes, agility work, and explosive training. Built for athletes of every level.</p>
+            <span class="card-cta">Explore Floors →</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CLASSES ========================================== -->
+    <section class="classes" id="classes">
+      <div class="container">
+        <div class="section-tag">
+          <span class="tag-line"></span>
+          <span>GROUP FITNESS</span>
+        </div>
+
+        <h2 class="display" data-fade>
+          50+ classes a week.<br/>
+          <em>All energy. No ego.</em>
+        </h2>
+
+        <div class="classes-list">
+          <div class="class-row" data-fade><span class="class-num">01</span><span class="class-name">Cycle / Cycle+</span><span class="class-tag">HIIT</span></div>
+          <div class="class-row" data-fade><span class="class-num">02</span><span class="class-name">HIIT Bootcamp</span><span class="class-tag">STRENGTH</span></div>
+          <div class="class-row" data-fade><span class="class-num">03</span><span class="class-name">Body Sculpt</span><span class="class-tag">TONING</span></div>
+          <div class="class-row" data-fade><span class="class-num">04</span><span class="class-name">Cardio Kickboxing</span><span class="class-tag">CARDIO</span></div>
+          <div class="class-row" data-fade><span class="class-num">05</span><span class="class-name">Yoga Flow</span><span class="class-tag">MOBILITY</span></div>
+          <div class="class-row" data-fade><span class="class-num">06</span><span class="class-name">Zumba</span><span class="class-tag">DANCE</span></div>
+          <div class="class-row" data-fade><span class="class-num">07</span><span class="class-name">Core Conditioning</span><span class="class-tag">STRENGTH</span></div>
+          <div class="class-row" data-fade><span class="class-num">08</span><span class="class-name">Booty Worx</span><span class="class-tag">TONING</span></div>
+          <div class="class-row" data-fade><span class="class-num">09</span><span class="class-name">Active Wisdom</span><span class="class-tag">SENIOR</span></div>
+          <div class="class-row" data-fade><span class="class-num">10</span><span class="class-name">Circuit Training</span><span class="class-tag">HIIT</span></div>
+        </div>
+
+        <a href="#" class="btn-line">View Full Class Schedule</a>
+      </div>
+    </section>
+
+    <!-- PICKLEBALL ======================================= -->
+    <section class="pickleball" id="pickleball">
+      <div class="pb-bg"></div>
+      <div class="container pb-inner">
+        <div class="pb-copy">
+          <div class="section-tag light">
+            <span class="tag-line"></span>
+            <span>NEW AT YOUFIT</span>
+          </div>
+          <h2 class="display light" data-fade>
+            Indoor <em>pickleball</em><br/>
+            is here.
+          </h2>
+          <p class="lead" data-fade>
+            Climate-controlled courts. Free equipment rentals with Premium+. Advanced booking so you never wait for a court. Florida's fastest-growing sport, now at your gym.
+          </p>
+          <div class="pb-cta-row">
+            <a href="#locations" class="btn-solid">Find a Court</a>
+            <a href="#" class="btn-line light">Learn More</a>
+          </div>
+        </div>
+
+        <div class="pb-visual">
+          <div class="pb-ball"></div>
+          <div class="pb-court">
+            <div class="court-line net"></div>
+            <div class="court-line kitchen"></div>
+            <div class="court-line sideline"></div>
+            <div class="court-line baseline"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOCATIONS ======================================== -->
+    <section class="locations" id="locations">
+      <div class="container">
+        <div class="section-tag">
+          <span class="tag-line"></span>
+          <span>FIND A GYM</span>
+        </div>
+
+        <h2 class="display center" data-fade>
+          We're right<br/>
+          <em>around the corner.</em>
+        </h2>
+
+        <div class="loc-controls">
+          <div class="loc-search">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+            <input type="text" id="locSearch" placeholder="City, zip, or address..." />
+          </div>
+          <div class="loc-filters">
+            <button class="filter active" data-region="all">All</button>
+            <button class="filter" data-region="south">South FL</button>
+            <button class="filter" data-region="central">Central FL</button>
+            <button class="filter" data-region="west">West FL</button>
+            <button class="filter" data-region="north">North FL</button>
+          </div>
+        </div>
+
+        <div class="loc-grid" id="locGrid">
+          <!-- Populated by JS -->
+        </div>
+
+        <p class="loc-footnote">Showing <span id="locCount">0</span> Florida locations. New gyms opening monthly.</p>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS ===================================== -->
+    <section class="testimonials">
+      <div class="container">
+        <div class="section-tag">
+          <span class="tag-line"></span>
+          <span>BUILT FOR YOU. PROVEN BY YOU.</span>
+        </div>
+
+        <h2 class="display center" data-fade>
+          Members <em>speak.</em>
+        </h2>
+
+        <div class="quote-rotator">
+          <div class="quote active" data-fade>
+            <div class="quote-mark">"</div>
+            <p>I joined for the price. I stayed for the people. YouFit makes training feel like it belongs to me, not the other way around.</p>
+            <div class="quote-author">
+              <span class="qa-name">Marisol R.</span>
+              <span class="qa-loc">Coral Gables · Member since 2023</span>
+            </div>
+          </div>
+          <div class="quote" data-fade>
+            <div class="quote-mark">"</div>
+            <p>The small group training sessions changed everything for me. Coach Dana actually watches your form. I'm lifting things I never thought I could.</p>
+            <div class="quote-author">
+              <span class="qa-name">Devon T.</span>
+              <span class="qa-loc">Boca Raton · Premium+ member</span>
+            </div>
+          </div>
+          <div class="quote" data-fade>
+            <div class="quote-mark">"</div>
+            <p>Three YouFit locations between my house and my office. I drop in wherever the day takes me. No other gym does that at this price.</p>
+            <div class="quote-author">
+              <span class="qa-name">Aisha P.</span>
+              <span class="qa-loc">Orlando · Premium member</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA ============================================== -->
+    <section class="cta" id="join">
+      <div class="cta-bg"></div>
+      <div class="container cta-inner">
+        <div class="cta-eyebrow">
+          <span class="pulse"></span>
+          <span>LIMITED TIME · ENDS 6/30/26</span>
+        </div>
+        <h2 class="display mega" data-fade>
+          Join for <em>$1.</em><br/>
+          Get 30 days <em>free.</em><br/>
+          Start training <em>today.</em>
+        </h2>
+        <div class="cta-actions">
+          <a href="#" class="btn-mega">
+            <span>Become a Member</span>
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#" class="btn-line light">Get a Free Pass</a>
+        </div>
+        <p class="cta-footnote">Biweekly billing starts after your free period. Cancel anytime. No long-term contracts.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER =========================================== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="nav-logo">
+          <span class="logo-mark">Y</span>
+          <span class="logo-text">YOU<span>FIT</span></span>
+        </div>
+        <p>Built for the people of Florida. Train with purpose.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Gyms</h4>
+        <a href="#locations">Find a gym</a>
+        <a href="#locations">South Florida</a>
+        <a href="#locations">Central Florida</a>
+        <a href="#locations">West Florida</a>
+        <a href="#locations">North Florida</a>
+      </div>
+      <div class="footer-col">
+        <h4>Train</h4>
+        <a href="#memberships">Memberships</a>
+        <a href="#classes">Group fitness</a>
+        <a href="#training">Personal training</a>
+        <a href="#training">Small group</a>
+        <a href="#pickleball">Indoor pickleball</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="#">About YouFit</a>
+        <a href="#">Careers</a>
+        <a href="#">Press</a>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <span>© 2026 YouFit Health Clubs. Florida-built.</span>
+      <span>This site is a design concept · Not affiliated with YouFit, Inc.</span>
+    </div>
+  </footer>
+
+  <!-- Scripts: GSAP, ScrollTrigger, Lenis smooth scroll -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
